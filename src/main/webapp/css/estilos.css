@@ -1,0 +1,112 @@
+* { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+body {
+    margin: 0;
+    background-color: #f2f4f7;
+    color: #223;
+}
+
+.contenedor {
+    max-width: 480px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.contenedor.ancho {
+    max-width: 720px;
+}
+
+h1 {
+    font-size: 22px;
+    color: #1b3a63;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #c6cbd4;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+textarea { resize: vertical; }
+
+button, .boton {
+    margin-top: 20px;
+    padding: 10px 18px;
+    background-color: #1b6ec2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover, .boton:hover { background-color: #155a9e; }
+
+.mensaje-error {
+    background-color: #fdecea;
+    color: #b3261e;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.mensaje-exito {
+    background-color: #e6f4ea;
+    color: #1e7b34;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.enlace-secundario { margin-top: 16px; font-size: 14px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #e2e5ea;
+}
+
+th { background-color: #f5f7fa; }
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    color: #fff;
+    background-color: #f0a500;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar a { font-size: 13px; color: #1b6ec2; text-decoration: none; }

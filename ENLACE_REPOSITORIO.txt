@@ -1,0 +1,26 @@
+Evidencia GA7-220501096-AA2-EV02
+Proyecto: App de Diagnostico y Soporte Tecnico Remoto y Asistencia Personalizada con Tecnicos Locales
+
+ENLACE DEL REPOSITORIO (GitHub):
+[PENDIENTE — pegar aqui el enlace despues de subir el proyecto, ver pasos abajo]
+
+-------------------------------------------------------------------
+PASOS PARA SUBIR ESTE PROYECTO A GITHUB Y OBTENER EL ENLACE
+-------------------------------------------------------------------
+Este proyecto ya se entrega con un repositorio Git inicializado
+localmente (carpeta .git) y con commits realizados. Para publicarlo:
+
+1. Crea un repositorio vacio en GitHub (sin README, sin .gitignore),
+   por ejemplo con el nombre: soporte-tecnico-app
+
+2. Dentro de la carpeta del proyecto, ejecuta en la terminal:
+
+   git remote add origin https://github.com/TU_USUARIO/soporte-tecnico-app.git
+   git branch -M main
+   git push -u origin main
+
+3. Copia la URL de tu repositorio (la que usaste en el paso 2, sin ".git"
+   al final) y pegala arriba, reemplazando "[PENDIENTE ...]".
+
+4. Vuelve a comprimir la carpeta del proyecto ya con este archivo
+   actualizado antes de subirlo a la plataforma del SENA.
